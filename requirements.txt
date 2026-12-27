@@ -1,0 +1,1 @@
+-r Krikbuzz-Starter/krikbuzz-live/requirements.txt

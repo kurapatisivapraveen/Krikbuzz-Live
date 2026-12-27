@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krikbuzz Live · Demo</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/live.js" defer></script>
+</head>
+<body>
+  <header><strong><span class="mark">///</span> Krikbuzz Live</strong><span id="status" role="status">Connecting…</span></header>
+  <main>
+    <div class="eyebrow">SIMULATED MATCH &nbsp; / &nbsp; 5 OVERS</div>
+    <h1>Hyderabad <i>vs</i> Vizag</h1>
+    <section class="panel" aria-label="Live scoreboard">
+      <svg viewBox="0 0 220 220" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(23 110 110)">
+          <circle cx="110" cy="110" r="104"/><circle cx="110" cy="110" r="92" stroke-dasharray="3 5"/>
+          <rect x="59" y="39" width="102" height="142" rx="51"/>
+          <rect x="97" y="75" width="26" height="70" fill="currentColor" fill-opacity=".15"/>
+          <path d="M90 82h40m-40 56h40M110 110L34 62M110 110l54 -66M110 110l27 53" />
+          <g fill="currentColor"><circle cx="34" cy="62" r="4"/><circle cx="164" cy="44" r="4"/><circle cx="137" cy="163" r="4"/></g>
+        </g>
+      </svg>
+      <div id="team">Opening match…</div>
+      <b id="score">–/–</b>
+      <div class="stats"><span>Overs <strong id="overs">–</strong></span><span>Run rate <strong id="rate">–</strong></span></div>
+      <div id="detail">Waiting for the first ball</div>
+    </section>
+    <div class="section-title"><h2>Ball by ball</h2><button id="pause" disabled>Pause connection</button></div>
+    <p id="message">Try a reconnect. Pause for 10 seconds, then resume to see the missed balls.</p>
+    <ol id="feed"><li>Loading deliveries…</li></ol>
+  </main>
+</body>
+</html>

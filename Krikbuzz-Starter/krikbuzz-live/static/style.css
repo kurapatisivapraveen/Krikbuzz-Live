@@ -1,0 +1,32 @@
+* {box-sizing:border-box}
+body {margin:0 auto;padding:0 18px 32px;max-width:780px;background:#f4f6f1;color:#142e29;font:16px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,.stats,.section-title,li {display:flex;align-items:center;justify-content:space-between}
+header {height:74px;border-bottom:1px solid #d5ded8;font-size:20px;letter-spacing:-.6px}
+.mark {letter-spacing:-2px;margin-right:5px;color:#087765;font-weight:1000;font-style:italic}
+#status {font-size:13px;letter-spacing:0;color:#075f50;background:#daf2e6;padding:6px 11px;border-radius:20px;font-weight:650}
+.eyebrow {margin-top:30px;letter-spacing:1.6px;font-size:11px;font-weight:750;color:#4d6963}
+h1 {margin:5px 0 20px;font-size:clamp(25px,5vw,36px);letter-spacing:-1.2px}
+i {font-weight:400;color:#647a71;font-size:.77em}
+.panel {background:linear-gradient(115deg,#082e2a,#07594f);color:white;padding:24px 26px;position:relative;overflow:hidden;border-radius:22px}
+svg {position:absolute;height:110%;right:-3%;top:-5%;color:#a8f9be;opacity:.35}
+#team {font-weight:650;color:#c1f79e}
+b {display:block;font-size:clamp(56px,11vw,78px);line-height:1.2;letter-spacing:-3px;margin-bottom:10px}
+.stats {justify-content:flex-start;gap:28px;font-size:14px;color:#c4ded7}
+.stats strong {color:white;font-size:17px;margin-left:4px}
+#detail {margin-top:18px;border-top:1px solid #ffffff40;padding-top:14px;font-size:13px}
+.panel div,.panel b {position:relative}
+.section-title {margin-top:26px}
+h2 {font-size:21px;letter-spacing:-.5px;margin:0}
+button {font:600 13px system-ui;background:white;padding:11px 13px;border:1px solid #b9d0c8;border-radius:10px;color:#065949;cursor:pointer}
+button:hover {background:#e2faee}
+button:focus-visible {outline:3px solid #e27112}
+p {color:#4d635b;font-size:14px;line-height:1.5;margin:10px 0 16px}
+ol {margin:0;padding:0 16px;list-style:none;background:white;border:1px solid #dee5dd;border-radius:16px}
+li {padding:13px 0;gap:12px;border-bottom:1px solid #e6ebe6;font-size:14px}
+li:last-child {border:0}
+li strong {flex:1}
+li small {color:#526c62;min-width:48px}
+.chip {display:grid;place-items:center;width:34px;height:34px;font-weight:700;border-radius:50%;background:#e9efe9}
+.boundary {color:#124538;background:#bbf197}
+.wicket {color:#982927;background:#ffe1de}
+@media(max-width:530px){svg{right:-32%;opacity:.21}.panel{padding:20px}.stats{gap:15px}header{font-size:18px}li{gap:8px}ol{padding:0 10px}}
